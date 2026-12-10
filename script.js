@@ -291,7 +291,7 @@ const translations = {
     "ach.tag": "04 / ERFOLGE & ZERTIFIKATE",
     "ach.title": "Wettbewerbe, Publikationen & Weiterbildungen",
     "ach.a0Title": "Digitale Universität",
-    "a0Desc": 'Teilnahme an den Modulen „Moderne Softwareentwicklung“ und „Künstliche Intelligenz: Hilfreiche Werkzeuge“ im Rahmen des Programms Digitale Universität.',
+    "ach.a0Desc": 'Teilnahme an den Modulen „Moderne Softwareentwicklung“ und „Künstliche Intelligenz: Hilfreiche Werkzeuge“ im Rahmen des Programms Digitale Universität.',
     "ach.a1Title": "TUA Astro-Hackathon 2026 — 2. Platz Regional & Finalist",
     "ach.a1Desc": "2. Platz mit Team ASİ am Cumhuriyet Teknokent Sivas und Teilnahme am nationalen Finale in Ankara.",
     "ach.a2Title": "Akademischer Konferenzbeitrag (Co-Autor)",
