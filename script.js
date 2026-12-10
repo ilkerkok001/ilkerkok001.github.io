@@ -79,7 +79,7 @@ const translations = {
     "ach.tag": "04 / BAŞARILAR & SERTİFİKALAR",
     "ach.title": "Yarışmalar, Yayınlar ve Eğitimler",
     "ach.a0Title": "Dijital Üniversite",
-    "ach.a0Desc": 'Dijital Üniversite Programı kapsamında "Modern Yazılım Geliştirme" ve "Yapay Zeka: Kolaylaştırıcı Araçlar" modüllerini almaktayım.',
+    "ach.a0Desc": "Dijital Üniversite Programı kapsamında 'Modern Yazılım Geliştirme' ve 'Yapay Zeka: Kolaylaştırıcı Araçlar' modüllerini almaktayım.",
     "ach.a1Title": "TUA Astro-Hackathon 2026 — Bölge 2.'liği & Ulusal Finalist",
     "ach.a1Desc": "Takım ASİ ile Cumhuriyet Teknokent Sivas etabında 2.'lik ödülü ve Ankara Ulusal Final katılımı.",
     "ach.a2Title": "Akademik Konferans Bildirisi Çalışması",
